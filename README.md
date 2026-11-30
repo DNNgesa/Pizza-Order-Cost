@@ -42,8 +42,6 @@ python pizza_order_cost.py
 
 ## Test Cases
 
-## Example Output
-
 Enter pizza size (small or large): large
 Enter the number of additional toppings: 4
 Enter the delivery distance in miles (0 for pickup): 8
