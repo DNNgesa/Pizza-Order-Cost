@@ -9,16 +9,15 @@ A Python command-line application that calculates the total cost of a pizza orde
   - Large: `$12.00`
 - **Additional Toppings:** `$1.00` per topping
 - **Delivery Fee:**
-  - Pickup (`0` miles): `$0.00`
   - First `5` miles (`0.1` – `5` miles): `$2.00` flat fee
   - Beyond `5` miles: `$2.00` plus `$1.00` for each additional mile
 
 ## Problem-Solving Design
 
 1. **Prompt the User for Inputs:**
-   - Read pizza size (`small` or `large`), normalize text to lowercase.
-   - Read number of additional toppings as an integer.
-   - Read delivery distance in miles as a float (`0` for pickup).
+   - Write pizza size (`small` or `large`), in lowercase.
+   - Write number of additional toppings as an integer.
+   - Write the delivery distance in miles as a number (use decimals not fractions if not whole).
 2. **Determine Base Cost:**
    - Use `if-elif-else` conditional logic to assign `$8.00` for `small` or `$12.00` for `large`.
 3. **Calculate Toppings Cost:**
@@ -50,6 +49,7 @@ python pizza_order_cost.py
 
 ## Example Output
 
+```text
 Enter pizza size (small or large): large
 Enter the number of additional toppings: 4
 Enter the delivery distance in miles (0 for pickup): 8
